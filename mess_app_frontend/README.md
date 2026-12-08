@@ -1,17 +1,24 @@
-# mess_app_frontend
+# Hostel Mess Management Flutter Client
 
-A new Flutter project.
+Flutter application for the Hostel Mess Management System. The code is organized into feature modules for authentication, members, rooms, menus, meals, billing, payments, mess-off scheduling, dashboard, profile, settings, and notifications.
 
-## Getting Started
+## Technology
 
-This project is a starting point for a Flutter application.
+- Flutter and Dart
+- Provider state management and GoRouter navigation
+- Dio HTTP client
+- Shared Preferences and Flutter Secure Storage
+- Firebase Messaging and local notifications integrations
 
-A few resources to get you started if this is your first Flutter project:
+## Run locally
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+From this directory, install the Flutter SDK and run:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```sh
+flutter pub get
+flutter run
+```
+
+Configure the development API endpoint and Firebase settings before testing connected workflows. Use development credentials only and never commit production secrets.
+
+See the [repository-level README](../README.md) for the application overview and companion API link.
